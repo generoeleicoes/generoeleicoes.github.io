@@ -35,8 +35,9 @@ a{color:inherit;text-decoration:none}
 .top .who small{display:block;font-family:var(--body);font-weight:600;font-size:12.5px;letter-spacing:0;color:var(--muted);margin-top:4px}
 h1{font-family:var(--display);font-weight:800;font-size:clamp(36px,10vw,50px);line-height:1;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
 h1 .hl{color:var(--plum)}
-.facts{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-top:20px;font-size:14px;font-weight:600;color:#4A3555}
-.facts b{font-family:var(--display);font-weight:800;font-size:28px;color:var(--plum);margin-right:4px;letter-spacing:-.02em}
+.facts{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:20px;font-size:14px;font-weight:600;color:#4A3555}
+.facts>span{display:inline-flex;align-items:center;gap:7px}
+.facts b{font-family:var(--display);font-weight:800;font-size:28px;line-height:1;color:var(--plum);letter-spacing:-.02em}
 .lede{font-size:17px;color:var(--muted);line-height:1.6;max-width:460px}
 .countries{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px;font-size:14px;font-weight:600;color:var(--muted)}
 .countries span{display:inline-flex;align-items:center;gap:7px}
@@ -101,7 +102,7 @@ footer b{font-family:var(--display);color:var(--ink);font-weight:700}
     <div class="who"><span data-i18n="genero">Gênero</span> <b>&amp;</b> <span data-i18n="eleicoes">Eleições</span><small data-i18n="sub">América do Sul · PPGCP/UFPE</small></div>
   </div>
 
-  <p class="eyebrow" data-i18n="eyebrow">Brasil · Colômbia · Peru · Pós-eleições 2026</p>
+  <p class="eyebrow" data-i18n="eyebrow">Brasil · Colômbia · Peru</p>
   <h1 data-i18n-html="h1">A eleição passou.<br><span class="hl">As promessas continuam.</span></h1>
   <p class="lede" data-i18n="lede">O que foi prometido para as mulheres nas eleições de 2026, com fontes abertas para acompanhar o que vem depois.</p>
   <div class="facts"><span><b>3</b><span data-i18n="f1">países</span></span><span><b>6</b><span data-i18n="f2">candidaturas</span></span><span><b>8</b><span data-i18n="f3">temas</span></span></div>
@@ -138,14 +139,14 @@ footer b{font-family:var(--display);color:var(--ink);font-weight:700}
 <script>
 /* idioma automático pelo navegador (?lang=es / ?lang=en para testar) */
 const T={
- es:{eyebrow:'Brasil · Colombia · Perú · Poselecciones 2026',f1:'países',f2:'candidaturas',f3:'temas',r_disc:'Estudiante · PPGCP/UFPE · Lattes',r_prof:'Profesor de la asignatura · PPGCP/UFPE · Lattes',genero:'Género',eleicoes:'Elecciones',sub:'Sudamérica · PPGCP/UFPE',h1:'La elección pasó.<br><span class="hl">Las promesas siguen.</span>',
+ es:{eyebrow:'Brasil · Colombia · Perú',f1:'países',f2:'candidaturas',f3:'temas',r_disc:'Estudiante · PPGCP/UFPE · Lattes',r_prof:'Profesor de la asignatura · PPGCP/UFPE · Lattes',genero:'Género',eleicoes:'Elecciones',sub:'Sudamérica · PPGCP/UFPE',h1:'La elección pasó.<br><span class="hl">Las promesas siguen.</span>',
   lede:'Lo que se prometió a las mujeres en las elecciones de 2026, con fuentes abiertas para seguir lo que viene después.',
   br:'Brasil',co:'Colombia',pe:'Perú',cta:'Abrir el sitio',h_explore:'En el sitio',
   l_prop:'Propuestas',d_prop:'Lo que prometió cada persona electa, con fragmento y fuente',l_tempo:'Conquistas',d_tempo:'Avances y retrocesos de los derechos de las mujeres',
   l_teste:'Prueba a ciegas',d_teste:'Elige propuestas sin saber de quién son',l_mapa:'Quién habla de qué',d_mapa:'Mapa de los temas de género en los planes',
   h_pesq:'Para investigar',l_met:'Metodología',d_met:'Cómo se leyeron los planes',l_dados:'Datos abiertos',d_dados:'Base y códigos en GitHub',l_campo:'Guía de escucha',d_campo:'Cuestionario en PDF',
   h_team:'Quiénes lo hicieron',note:'Cada nombre lleva al currículo Lattes.',foot1:'Proyecto independiente · PPGCP/UFPE'},
- en:{eyebrow:'Brazil · Colombia · Peru · After the 2026 elections',f1:'countries',f2:'candidates',f3:'topics',r_disc:'Graduate student · PPGCP/UFPE · Lattes',r_prof:'Course professor · PPGCP/UFPE · Lattes',genero:'Gender',eleicoes:'Elections',sub:'South America · PPGCP/UFPE',h1:'The election is over.<br><span class="hl">The promises remain.</span>',
+ en:{eyebrow:'Brazil · Colombia · Peru',f1:'countries',f2:'candidates',f3:'topics',r_disc:'Graduate student · PPGCP/UFPE · Lattes',r_prof:'Course professor · PPGCP/UFPE · Lattes',genero:'Gender',eleicoes:'Elections',sub:'South America · PPGCP/UFPE',h1:'The election is over.<br><span class="hl">The promises remain.</span>',
   lede:'What was promised to women in the 2026 elections, with open sources to follow what comes next.',
   br:'Brazil',co:'Colombia',pe:'Peru',cta:'Open the site',h_explore:'On the site',
   l_prop:'Promises',d_prop:'What each elected candidate promised, with excerpt and source',l_tempo:'Milestones',d_tempo:'Gains and setbacks in women’s rights',
